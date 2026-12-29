@@ -1,97 +1,34 @@
-📊 Sales Dashboard – Power BI
-📌 Overview
-This project features an interactive Sales Dashboard created in Power BI to analyze revenue, sales trends, and product performance. Data cleaning and transformation were performed to ensure accuracy, consistency, and usability, enabling data-driven decision-making.
+# Sales Dashboard | Power BI
 
-🔹 Features
-Interactive Visuals – Filter and drill down by region, product, or time period
+A portfolio project exploring sales trends, product performance and regional comparisons using Power BI and Power Query. The report is a demonstration, not a verified client deployment or a live reporting service.
 
-Sales Trend Analysis – Monthly and yearly revenue insights
+## Project files
 
-Top/Bottom Products – Identify best and worst performers
+| File | Purpose |
+| --- | --- |
+| `Sales Dashboard.pbix` | Existing Power BI report |
+| `Sales Dashboard Screenshot.png` | Saved dashboard preview |
+| `SuperStore Sales DataSet.xlsx` | Excel workbook included in the repository |
+| `blue bg.jpg` | Existing project image asset |
 
-Regional Performance – Compare sales across locations
+## What the project illustrates
 
-Clean & Accurate Data – Processed for reliability
+- Sales reporting and KPI presentation
+- Product and geographic performance comparisons
+- Time-based analysis and interactive report filters
+- Data preparation with Power Query
 
-🔹 Data Cleaning Process
-Removed duplicates and inconsistencies
+## Reviewing the report
 
-Handled missing or null values
+1. Open the PBIX file in Power BI Desktop.
+2. If a source path is unavailable, inspect its existing queries and data source settings before attempting a refresh. The repository contains an XLSX workbook, not a CSV.
+3. Use data you have permission to use. If the report expects a local file source, update the source path to a compatible, authorized workbook.
+4. Once refresh succeeds, reconcile totals against the source and test the report filters before relying on the results.
 
-Standardized date, currency, and category formats
+The current file inventory is confirmed. A fresh Power BI Desktop refresh, data provenance and KPI reconciliation have not been independently verified. No dataset or image reuse license is asserted here.
 
-Created calculated columns and measures for KPIs
+## Dashboard preview
 
-📂 Tools Used
-Power BI – Data visualization and dashboard creation
+![Saved Sales Dashboard preview](Sales%20Dashboard%20Screenshot.png)
 
-Power Query – Data cleaning and transformation
-
-Excel / CSV – Data source
-
-🚀 How to Use
-Open the .pbix file in Power BI Desktop
-
-Load the dataset (if not already included)
-
-Explore the dashboard using filters and slicers
-
-📸 Dashboard Preview
-(Insert screenshot of your dashboard here)
-
-Do you want me to also make a shorter, polished version of this README so it looks good on GitHub in just 6–8 lines? That would make it more concise and eye-catching.
-
-
-
-
-
-
-
-
-You said:
-I am also add the csv file and you mention the import file 
-
-
-ChatGPT said:
-Here’s the updated README.md with mention of the CSV import:
-
-📊 Sales Dashboard – Power BI
-📌 Overview
-This project features an interactive Sales Dashboard created in Power BI to analyze revenue, sales trends, and product performance. Data cleaning and transformation were performed to ensure accuracy, consistency, and usability, enabling data-driven decision-making.
-
-🔹 Features
-Interactive Visuals – Filter and drill down by region, product, or time period
-
-Sales Trend Analysis – Monthly and yearly revenue insights
-
-Top/Bottom Products – Identify best and worst performers
-
-Regional Performance – Compare sales across locations
-
-Clean & Accurate Data – Processed for reliability
-
-🔹 Data Cleaning Process
-Removed duplicates and inconsistencies
-
-Handled missing or null values
-
-Standardized date, currency, and category formats
-
-Created calculated columns and measures for KPIs
-
-📂 Tools Used
-Power BI – Data visualization and dashboard creation
-
-Power Query – Data cleaning and transformation
-
-CSV File – Raw sales data source
-
-🚀 How to Use
-Open the .pbix file in Power BI Desktop
-
-Import the provided sales_data.csv file
-
-Explore the dashboard using filters and slicers
-
-## 📸 Dashboard Preview
-![Sales Dashboard Screenshot](https://github.com/visheshjain392/Sales-Dashboard/blob/main/Sales%20Dashboard%20Screenshot.png)
+For Power BI source configuration, see [Microsoft's data sources guide](https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-data-sources).
